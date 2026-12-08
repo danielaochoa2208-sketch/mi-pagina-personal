@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f3ee">
+
+    <title>Mi espacio personal</title>
+
+    <!-- TAILWIND CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#f5f3ee] text-[#41372f] font-sans leading-relaxed">
+
+    <main class="max-w-[1100px] mx-auto px-4 py-8 sm:px-6 md:px-8">
+
+        <!-- ENCABEZADO -->
+        <header class="flex flex-col items-center justify-between gap-3 mb-9 md:flex-row">
+
+            <a class="flex items-center gap-2.5 text-[#41372f] text-2xl font-bold no-underline" href="#">
+                <span class="text-[#b77c58] text-3xl">✳</span>
+                <span>mi espacio</span>
+            </a>
+
+            <span class="text-[#897b6f] text-sm">
+                Un poquito sobre mí
+            </span>
+
+        </header>
+
+        <!-- INFORMACIÓN PERSONAL -->
+        <section class="relative overflow-hidden bg-[#fffdf9] rounded-[25px] p-6 sm:p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-9 shadow-[0_8px_25px_rgba(65,55,47,0.06)]">
+
+            <div class="max-w-[570px] relative z-10 text-center md:text-left">
+
+                <p class="text-[#a87857] text-xs font-bold tracking-[2px] mb-4">
+                    <span class="inline-block w-2 h-2 bg-[#7d9c78] rounded-full mr-1.5"></span>
+                    ¡Hola, un gusto conocerte!
+                </p>
+
+                <h1 class="text-3xl md:text-[38px] leading-tight font-bold mb-5" id="profile-name">
+                    Soy
+                    <span class="text-[#a87857]">
+                        Karol Daniela<br class="hidden md:block">
+                        Puchana Ochoa
+                    </span>
+                </h1>
+
+                <p class="text-[#81756b] text-base max-w-[480px] mb-7 mx-auto md:mx-0">
+                    Este es mi perfil.
+                    Aquí puedes conocer un poco más sobre mí
+                    y saludar a mis amigos.
+                </p>
+
+                <div class="flex flex-wrap justify-center md:justify-start gap-6">
+
+                    <div class="flex items-center gap-3">
+                        <span class="text-[#b77c58] text-2xl">☀</span>
+
+                        <span>
+                            <span class="block text-[#a49a91] text-[10px] tracking-wider">
+                                EDAD
+                            </span>
+                            <strong class="text-sm">17 años</strong>
+                        </span>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <span class="text-[#b77c58] text-2xl">♡</span>
+
+                        <span>
+                            <span class="block text-[#a49a91] text-[10px] tracking-wider">
+                                ME GUSTA
+                            </span>
+                            <strong class="text-sm">Lo sencillo y lo creativo</strong>
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FOTOGRAFÍA -->
+            <div class="text-center relative z-10">
+
+                <div class="relative w-[180px] h-[210px] sm:w-[230px] sm:h-[260px] bg-[#e9b78e] rounded-t-[140px] rounded-b-[35px]">
+
+                    <img
+                        src="img/mi-foto.jpg"
+                        alt="Fotografía personal de Karol Daniela"
+                        class="w-full h-full object-cover rounded-t-[140px] rounded-b-[35px]"
+                    >
+
+                    <span class="absolute -right-4 bottom-5 bg-[#fffdf9] text-[#a87857] px-4 py-2 rounded-full text-sm font-bold shadow-md">
+                        ¡🤍!
+                    </span>
+
+                </div>
+
+                <p class="text-xs text-[#897b6f] mt-4">
+                    Un poquito sobre mí
+                </p>
+
+            </div>
+
+            <span class="absolute top-5 right-[30%] text-[#d8b99d] text-3xl">✳</span>
+            <span class="absolute bottom-5 right-7 text-[#d8b99d] text-3xl">✦</span>
+
+        </section>
+
+        <!-- HOBBIES -->
+        <section class="mt-14">
+
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 mb-6">
+
+                <div>
+                    <p class="text-[#a87857] text-xs font-bold tracking-[2px] mb-1">
+                        FUERA DE LA PANTALLA
+                    </p>
+
+                    <h2 class="text-2xl md:text-[27px] font-bold">
+                        Cosas que disfruto hacer...
+                    </h2>
+                </div>
+
+                <span class="text-[#897b6f] text-sm">
+                    Mis hobbies favoritos
+                </span>
+
+            </div>
+
+            <div class="flex flex-wrap gap-3">
+
+                <span class="bg-[#fffdf9] border border-[#e9dfd3] px-5 py-3 rounded-full text-sm text-[#66574b]">
+                    🐎 Montar a caballo
+                </span>
+
+                <span class="bg-[#fffdf9] border border-[#e9dfd3] px-5 py-3 rounded-full text-sm text-[#66574b]">
+                    🎧 Escuchar música
+                </span>
+
+                <span class="bg-[#fffdf9] border border-[#e9dfd3] px-5 py-3 rounded-full text-sm text-[#66574b]">
+                    💃 Bailar
+                </span>
+
+                <span class="bg-[#fffdf9] border border-[#e9dfd3] px-5 py-3 rounded-full text-sm text-[#66574b]">
+                    ⚽ Jugar fútbol
+                </span>
+
+                <span class="bg-[#fffdf9] border border-[#e9dfd3] px-5 py-3 rounded-full text-sm text-[#66574b]">
+                    👨‍👩‍👧‍👦 Compartir en familia
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- SECCIÓN DE AMIGOS -->
+        <section class="mt-14">
+
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 mb-6">
+
+                <div>
+                    <p class="text-[#a87857] text-xs font-bold tracking-[2px] mb-1">
+                        BUENA COMPAÑÍA
+                    </p>
+
+                    <h2 class="text-2xl md:text-[27px] font-bold">
+                        Mis amigos
+                        <span id="friend-count" class="inline-block bg-[#e9e0d5] text-[#8d6b53] rounded-full px-3 py-0.5 text-sm align-middle">
+                            0
+                        </span>
+                    </h2>
+                </div>
+
+                <span class="text-[#897b6f] text-sm md:text-right">
+                    Las personas que quiero hacen mi vida mucho más feliz.
+                </span>
+
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- FORMULARIO -->
+                <form
+                    class="bg-[#fffdf9] rounded-[20px] p-5 sm:p-7 shadow-[0_8px_25px_rgba(65,55,47,0.05)]"
+                    id="friend-form"
+                    novalidate
+                >
+
+                    <h3 class="text-lg font-bold mb-2">
+                        Agrega a alguien
+                    </h3>
+
+                    <p class="text-[#897b6f] text-sm mb-5">
+                        Completa sus datos para sumarlo a la lista.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+                        <label class="block text-sm font-bold mb-4">
+                            Nombre
+
+                            <input
+                                id="first-name"
+                                name="nombre"
+                                type="text"
+                                placeholder="Ej. Camila"
+                                required
+                                minlength="2"
+                                maxlength="40"
+                                pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñÀ-ÿ' -]{2,40}"
+                                autocomplete="given-name"
+                                title="Escribe un nombre de 2 a 40 letras."
+                                class="block w-full mt-2 p-3 border border-[#e3d9ce] rounded-xl bg-[#faf8f4] text-sm outline-none focus:border-[#b77c58] focus:ring-2 focus:ring-[#b77c58]/20"
+                            >
+                        </label>
+
+                        <label class="block text-sm font-bold mb-4">
+                            Apellido
+
+                            <input
+                                id="last-name"
+                                name="apellido"
+                                type="text"
+                                placeholder="Ej. Torres"
+                                required
+                                minlength="2"
+                                maxlength="40"
+                                pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñÀ-ÿ' -]{2,40}"
+                                autocomplete="family-name"
+                                title="Escribe un apellido de 2 a 40 letras."
+                                class="block w-full mt-2 p-3 border border-[#e3d9ce] rounded-xl bg-[#faf8f4] text-sm outline-none focus:border-[#b77c58] focus:ring-2 focus:ring-[#b77c58]/20"
+                            >
+                        </label>
+
+                    </div>
+
+                    <label class="block text-sm font-bold mb-4">
+                        Correo electrónico
+
+                        <input
+                            id="email"
+                            name="email"
+                            type="email"
+                            placeholder="camila@correo.com"
+                            required
+                            maxlength="254"
+                            autocomplete="email"
+                            class="block w-full mt-2 p-3 border border-[#e3d9ce] rounded-xl bg-[#faf8f4] text-sm outline-none focus:border-[#b77c58] focus:ring-2 focus:ring-[#b77c58]/20"
+                        >
+                    </label>
+
+                    <button
+                        type="submit"
+                        class="w-full p-3.5 rounded-xl bg-[#476f65] text-white text-sm font-bold hover:bg-[#36594f] transition-colors cursor-pointer"
+                    >
+                        Agregar a mis amigos
+                        <span class="ml-2">↗</span>
+                    </button>
+
+                    <p
+                        class="text-[#476f65] text-sm mt-3"
+                        id="form-message"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                </form>
+
+                <!-- LISTA DE AMIGOS -->
+                <div class="bg-[#fffdf9] rounded-[20px] p-5 sm:p-7 shadow-[0_8px_25px_rgba(65,55,47,0.05)]">
+
+                    <div class="flex justify-between items-center mb-5">
+
+                        <h3 class="text-lg font-bold">
+                            Lista de amigos
+                        </h3>
+
+                        <span class="text-[#b77c58] text-2xl">✳</span>
+
+                    </div>
+
+                    <p class="text-[#9a9087] text-sm py-5" id="empty-state">
+                        Todavía no hay amigos en la lista.
+                        ¡Agrega al primero!
+                    </p>
+
+                    <ul class="list-none" id="friend-list" aria-live="polite">
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="text-center mt-14 text-[#968a7e] text-sm">
+            Hecho con cariño
+            <span class="text-[#c27b70]">♥</span>
+            · Mi espacio personal
+        </footer>
+
+    </main>
+
+    <!-- ARCHIVOS JAVASCRIPT -->
+    <script src="js/perfil.js"></script>
+    <script src="js/amigos.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,551 @@
+/* =================================
+   CONFIGURACIÓN GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f3ee;
+    color: #41372f;
+    line-height: 1.6;
+}
+
+.page-shell {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+/* =================================
+   ENCABEZADO
+================================= */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #41372f;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.brand-mark {
+    color: #b77c58;
+    font-size: 28px;
+}
+
+.topbar-note,
+.heading-note {
+    color: #897b6f;
+    font-size: 14px;
+}
+
+/* =================================
+   PRESENTACIÓN PERSONAL
+================================= */
+
+.intro-card {
+    background-color: #fffdf9;
+    border-radius: 25px;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(65, 55, 47, 0.06);
+}
+
+.profile-copy {
+    max-width: 570px;
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow {
+    color: #a87857;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: #7d9c78;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+h1 {
+    font-size: 38px;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #a87857;
+}
+
+.intro-text {
+    color: #81756b;
+    font-size: 16px;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.profile-facts {
+    display: flex;
+    gap: 35px;
+}
+
+.fact {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fact-icon {
+    font-size: 26px;
+    color: #b77c58;
+}
+
+.fact-label {
+    display: block;
+    color: #a49a91;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.fact strong {
+    font-size: 14px;
+}
+
+/* =================================
+   FOTO PERSONAL
+================================= */
+
+.portrait-wrap {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.portrait {
+    width: 230px;
+    height: 260px;
+    background-color: #e9b78e;
+    border-radius: 140px 140px 35px 35px;
+    position: relative;
+    overflow: visible;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 140px 140px 35px 35px;
+}
+
+.portrait-sticker {
+    position: absolute;
+    right: -15px;
+    bottom: 20px;
+    background-color: #fffdf9;
+    color: #a87857;
+    padding: 8px 17px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.photo-hint {
+    font-size: 12px;
+    color: #897b6f;
+    margin-top: 15px;
+}
+
+.decor {
+    position: absolute;
+    color: #d8b99d;
+    font-size: 30px;
+}
+
+.decor-one {
+    top: 20px;
+    right: 30%;
+}
+
+.decor-two {
+    bottom: 20px;
+    right: 30px;
+}
+
+/* =================================
+   SECCIONES
+================================= */
+
+.hobbies-section,
+.friends-section {
+    margin-top: 55px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 27px;
+}
+
+.heading-note {
+    text-align: right;
+}
+
+/* =================================
+   HOBBIES
+================================= */
+
+.hobby-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hobby-chip {
+    background-color: #fffdf9;
+    border: 1px solid #e9dfd3;
+    padding: 13px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    color: #66574b;
+}
+
+.hobby-chip span {
+    margin-right: 7px;
+}
+
+/* =================================
+   AMIGOS
+================================= */
+
+.friends-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.friend-form,
+.friends-list-panel {
+    background-color: #fffdf9;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(65, 55, 47, 0.05);
+}
+
+.friend-form h3,
+.friends-list-panel h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.form-intro {
+    color: #897b6f;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.friend-form label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 17px;
+}
+
+.name-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.friend-form input {
+    width: 100%;
+    display: block;
+    padding: 13px;
+    margin-top: 7px;
+    border: 1px solid #e3d9ce;
+    border-radius: 10px;
+    background-color: #faf8f4;
+    font-size: 13px;
+    outline: none;
+}
+
+.friend-form input:focus {
+    border-color: #b77c58;
+    box-shadow: 0 0 0 3px rgba(183, 124, 88, 0.12);
+}
+
+.friend-form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background-color: #476f65;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.friend-form button:hover {
+    background-color: #36594f;
+}
+
+.friend-form button span {
+    margin-left: 8px;
+}
+
+.form-message {
+    color: #476f65;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* =================================
+   LISTA DE AMIGOS
+================================= */
+
+.list-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.list-sparkle {
+    color: #b77c58;
+    font-size: 25px;
+}
+
+.count-badge {
+    display: inline-block;
+    background-color: #e9e0d5;
+    color: #8d6b53;
+    border-radius: 20px;
+    padding: 2px 10px;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.empty-state {
+    color: #9a9087;
+    font-size: 14px;
+    padding: 20px 0;
+}
+
+.friend-list {
+    list-style: none;
+}
+
+.friend-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 0;
+    border-bottom: 1px solid #eee8e0;
+}
+
+.friend-initials {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #e9d6c4;
+    color: #76563f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.friend-details {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.friend-details strong {
+    font-size: 14px;
+}
+
+.friend-email {
+    font-size: 12px;
+    color: #92877d;
+    overflow-wrap: anywhere;
+}
+
+/* =================================
+   PIE DE PÁGINA
+================================= */
+
+footer {
+    text-align: center;
+    margin-top: 60px;
+    color: #968a7e;
+    font-size: 13px;
+}
+
+footer span {
+    color: #c27b70;
+}
+
+/* =================================
+   CELULARES
+================================= */
+
+@media (max-width: 750px) {
+
+    .page-shell {
+        padding: 20px 15px;
+    }
+
+    .topbar {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .intro-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .profile-copy {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .intro-text {
+        max-width: 100%;
+    }
+
+    .profile-facts {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .portrait {
+        width: 180px;
+        height: 210px;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .heading-note {
+        text-align: left;
+    }
+
+    .friends-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .name-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .friend-form,
+    .friends-list-panel {
+        padding: 20px;
+    }
+
+}
+
+/* =================================
+   TABLETS E IPADS
+================================= */
+
+@media (min-width: 751px) and (max-width: 1024px) {
+
+    .page-shell {
+        width: 94%;
+        padding: 25px 20px;
+    }
+
+    .intro-card {
+        gap: 24px;
+        padding: 35px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .portrait {
+        width: 190px;
+        height: 220px;
+    }
+
+    .friends-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .friend-form,
+    .friends-list-panel {
+        padding: 20px;
+    }
+
+}
+
+/* =================================
+   COMPUTADORES
+================================= */
+
+@media (min-width: 1025px) {
+
+    .page-shell {
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .friends-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+}
